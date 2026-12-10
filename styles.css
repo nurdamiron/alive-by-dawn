@@ -53,3 +53,4 @@ footer .ic{width:16px;height:16px;vertical-align:-3px;margin-right:4px}
 .brand{display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;border:1px solid var(--border);border-radius:var(--radius);background:var(--card);box-shadow:var(--shadow);color:var(--foreground)!important;text-decoration:none;font-size:.85rem;font-weight:500}
 .brand:hover{background:var(--muted)}
 .brand svg,.brand img{width:28px;height:28px;border-radius:6px}
+.brands.top{margin:14px 0 0}
