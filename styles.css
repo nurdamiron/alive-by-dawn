@@ -22,3 +22,10 @@ ol.eps span{color:var(--mut);font-size:.85rem;margin-right:8px}
 .cards{display:grid;gap:10px}.card{padding:14px;border:1px solid var(--bd);border-radius:12px;background:var(--card)}.card h3{margin:0 0 4px;font-size:1rem}.card p{margin:0;color:var(--mut)}
 details{border-bottom:1px solid var(--bd);padding:10px 0}summary{cursor:pointer;font-weight:600}details p{margin:8px 0 0;color:var(--mut)}
 footer{margin-top:36px;color:var(--mut);font-size:.85rem;text-align:center}
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.strip a{flex:0 0 42%;max-width:190px;scroll-snap-align:start;color:var(--fg);text-decoration:none;font-size:.85rem;font-weight:600}
+.strip img{width:100%;height:auto;border-radius:12px;border:1px solid var(--bd);display:block;margin-bottom:4px}
+.proof{color:var(--mut);font-size:.9rem;margin:8px 0 0}
+.all{font-size:.95rem;margin:20px 0 8px;color:var(--mut)}
+.btn{transition:transform .15s}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}.btn:hover{transform:none}}
